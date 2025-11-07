@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node src/index.js",
     "dev": "nodemon src/index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "mocha ./tests/**/*.test.js --reporter mochawesome --timeout 200000"
   },
   "keywords": [],
   "author": "",
@@ -16,8 +16,13 @@
   },
   "dependencies": {
     "body-parser": "^2.2.0",
+    "chai": "^4.5.0",
+    "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
+    "mocha": "^11.7.5",
+    "mochawesome": "^7.1.4",
+    "supertest": "^7.1.4",
     "swagger-ui-express": "^5.0.1"
   }
 }

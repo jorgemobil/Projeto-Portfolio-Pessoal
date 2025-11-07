@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Instrument Inventory API",
+    "title": "Estoque Instrumentos API",
     "version": "1.0.0",
     "description": "API para cadastro e acompanhamento de instrumentos musicais em estoque"
   },

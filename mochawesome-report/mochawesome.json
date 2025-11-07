@@ -1,0 +1,196 @@
+{
+  "stats": {
+    "suites": 4,
+    "tests": 2,
+    "passes": 2,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-11-07T03:23:33.674Z",
+    "end": "2025-11-07T03:23:33.707Z",
+    "duration": 33,
+    "testsRegistered": 2,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "a782d84c-b831-4bce-bdca-60fbccf85755",
+      "title": "",
+      "fullFile": "",
+      "file": "",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "3ad6ad43-3888-4c91-92b6-418dbb23330b",
+          "title": "Instrumentos",
+          "fullFile": "C:\\Projetos\\Projeto-Portfolio-Pessoal\\tests\\instrumentos.test.js",
+          "file": "\\tests\\instrumentos.test.js",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [],
+          "suites": [
+            {
+              "uuid": "0dcf02e0-702b-4cea-bc85-08edd459f805",
+              "title": "POST /instruments",
+              "fullFile": "C:\\Projetos\\Projeto-Portfolio-Pessoal\\tests\\instrumentos.test.js",
+              "file": "\\tests\\instrumentos.test.js",
+              "beforeHooks": [
+                {
+                  "title": "\"before each\" hook in \"POST /instruments\"",
+                  "fullTitle": "Instrumentos POST /instruments \"before each\" hook in \"POST /instruments\"",
+                  "timedOut": false,
+                  "duration": 20,
+                  "state": null,
+                  "speed": null,
+                  "pass": false,
+                  "fail": false,
+                  "pending": false,
+                  "context": null,
+                  "code": "token = await obterToken('encarregado@example.com', 'password')",
+                  "err": {},
+                  "uuid": "7d73fa42-e245-4f55-9652-69efdb4beae1",
+                  "parentUUID": "0dcf02e0-702b-4cea-bc85-08edd459f805",
+                  "isHook": true,
+                  "skipped": false
+                }
+              ],
+              "afterHooks": [],
+              "tests": [
+                {
+                  "title": "Deve retornar sucesso com 201 com o instrumento criado quando usar dados válidos",
+                  "fullTitle": "Instrumentos POST /instruments Deve retornar sucesso com 201 com o instrumento criado quando usar dados válidos",
+                  "timedOut": false,
+                  "duration": 3,
+                  "state": "passed",
+                  "speed": "fast",
+                  "pass": true,
+                  "fail": false,
+                  "pending": false,
+                  "context": null,
+                  "code": "const resposta = await request('http://localhost:3000')\n        .post('/instruments')\n        .set('Content-Type', 'application/json')\n        .set('Authorization', 'Bearer ' + token)\n        .send({\n          name: 'Violino',\n          color: 'Marrom',\n          quantity: 5,\n        });\n      expect(resposta.status).to.equal(201);",
+                  "err": {},
+                  "uuid": "722adad4-26ef-4e1b-a0f8-79a9c847d1fa",
+                  "parentUUID": "0dcf02e0-702b-4cea-bc85-08edd459f805",
+                  "isHook": false,
+                  "skipped": false
+                }
+              ],
+              "suites": [],
+              "passes": [
+                "722adad4-26ef-4e1b-a0f8-79a9c847d1fa"
+              ],
+              "failures": [],
+              "pending": [],
+              "skipped": [],
+              "duration": 3,
+              "root": false,
+              "rootEmpty": false,
+              "_timeout": 200000
+            }
+          ],
+          "passes": [],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 0,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 200000
+        },
+        {
+          "uuid": "bc3d4db0-b856-4d47-96c3-b39459948e76",
+          "title": "Login",
+          "fullFile": "C:\\Projetos\\Projeto-Portfolio-Pessoal\\tests\\login.test.js",
+          "file": "\\tests\\login.test.js",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [],
+          "suites": [
+            {
+              "uuid": "c1de30ae-ecfc-4b50-a836-317a0c2c98c9",
+              "title": "POST /login",
+              "fullFile": "C:\\Projetos\\Projeto-Portfolio-Pessoal\\tests\\login.test.js",
+              "file": "\\tests\\login.test.js",
+              "beforeHooks": [],
+              "afterHooks": [],
+              "tests": [
+                {
+                  "title": "Deve retornar 200 com token em string quando usar credenciais válidas",
+                  "fullTitle": "Login POST /login Deve retornar 200 com token em string quando usar credenciais válidas",
+                  "timedOut": false,
+                  "duration": 5,
+                  "state": "passed",
+                  "speed": "fast",
+                  "pass": true,
+                  "fail": false,
+                  "pending": false,
+                  "context": null,
+                  "code": "const resposta = await request('http://localhost:3000')\n  .post('/auth/login')\n  .set('Content-Type', 'application/json')\n  .send({\n    'email':    'encarregado@example.com',\n    'password': 'password'\n  })\n  expect(resposta.status).to.equal(200);\n  expect(resposta.body.token).to.be.a('string');",
+                  "err": {},
+                  "uuid": "f7b89ad5-acbc-4928-a31a-b09da223cb92",
+                  "parentUUID": "c1de30ae-ecfc-4b50-a836-317a0c2c98c9",
+                  "isHook": false,
+                  "skipped": false
+                }
+              ],
+              "suites": [],
+              "passes": [
+                "f7b89ad5-acbc-4928-a31a-b09da223cb92"
+              ],
+              "failures": [],
+              "pending": [],
+              "skipped": [],
+              "duration": 5,
+              "root": false,
+              "rootEmpty": false,
+              "_timeout": 200000
+            }
+          ],
+          "passes": [],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 0,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 200000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 200000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "11.7.5"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": null,
+      "version": "6.3.2"
+    }
+  }
+}

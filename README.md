@@ -27,6 +27,12 @@ API REST para cadastro e acompanhamento de instrumentos musicais em estoque.
 npm install
 npm run dev
 ```
+## Execução
+```bash
+npm start
+```
+
+
 A API estará disponível em `http://localhost:3000`
 
 ## Endpoints principais
